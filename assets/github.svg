@@ -1,28 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="228" viewBox="0 0 800 228" role="img" aria-labelledby="title desc">
-<title id="title">wangzhigang1999: 892 contributions, 80 active days in the last 12 weeks</title>
-<desc id="desc">Updated 2026-12-01 UTC. GitHub contribution counts, not all Git commits. Best streak is limited to this 84-day window. The four categories do not include repository creation or restricted activity.</desc>
+<title id="title">wangzhigang1999: 945 contributions, 80 active days in the last 12 weeks</title>
+<desc id="desc">Updated 2026-12-02 UTC. GitHub contribution counts, not all Git commits. Best streak is limited to this 84-day window. The four categories do not include repository creation or restricted activity.</desc>
 <rect x=".5" y=".5" width="799" height="227" rx="12" fill="#fff" stroke="#dfe5df"/>
 <text x="24" y="28" font-size="14" fill="#34473a" font-weight="600" font-family="Segoe UI,Arial,sans-serif">GitHub activity</text>
 <text x="692" y="28" font-size="11" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Last 12 weeks</text>
-<text x="24" y="81" font-size="32" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">892</text>
+<text x="24" y="81" font-size="32" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">945</text>
 <text x="24" y="102" font-size="11" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">contributions</text>
 <text x="180" y="81" font-size="32" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">80</text>
 <text x="180" y="102" font-size="11" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">active days</text>
 <text x="328" y="81" font-size="32" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">73</text>
 <text x="328" y="102" font-size="11" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">best streak · days</text>
 <path d="M24 122H462" stroke="#e8ece7"/>
-<text x="24" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">97</text>
+<text x="24" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">96</text>
 <text x="24" y="174" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Commits</text>
-<text x="138" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">61</text>
+<text x="138" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">60</text>
 <text x="138" y="174" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">PRs opened</text>
-<text x="252" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">33</text>
+<text x="252" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">32</text>
 <text x="252" y="174" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Issues opened</text>
-<text x="366" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">28</text>
+<text x="366" y="153" font-size="22" fill="#365744" font-weight="600" font-family="Segoe UI,Arial,sans-serif">27</text>
 <text x="366" y="174" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">PR reviews</text>
 <text x="514" y="87" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Mon</text>
 <text x="514" y="121" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Wed</text>
 <text x="514" y="155" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Fri</text>
-<rect x="548" y="111" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-09-09: 4 contributions</title></rect>
 <rect x="548" y="128" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-09-10: 2 contributions</title></rect>
 <rect x="548" y="145" width="13" height="13" rx="3" fill="#d9dfcf"><title>2026-09-11: 0 contributions</title></rect>
 <rect x="548" y="162" width="13" height="13" rx="3" fill="#d9dfcf"><title>2026-09-12: 0 contributions</title></rect>
@@ -44,7 +43,7 @@
 <rect x="599" y="77" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-09-28: 9 contributions</title></rect>
 <rect x="599" y="94" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-09-29: 7 contributions</title></rect>
 <rect x="599" y="111" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-09-30: 1 contributions</title></rect>
-<rect x="599" y="128" width="13" height="13" rx="3" fill="#8da780"><title>2026-10-01: 13 contributions</title></rect>
+<rect x="599" y="128" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-10-01: 13 contributions</title></rect>
 <rect x="599" y="145" width="13" height="13" rx="3" fill="#8da780"><title>2026-10-02: 16 contributions</title></rect>
 <rect x="599" y="162" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-10-03: 1 contributions</title></rect>
 <rect x="616" y="60" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-10-04: 1 contributions</title></rect>
@@ -72,21 +71,21 @@
 <rect x="667" y="77" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-10-26: 34 contributions</title></rect>
 <rect x="667" y="94" width="13" height="13" rx="3" fill="#344b38"><title>2026-10-27: 48 contributions</title></rect>
 <rect x="667" y="111" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-10-28: 31 contributions</title></rect>
-<rect x="667" y="128" width="13" height="13" rx="3" fill="#344b38"><title>2026-10-29: 41 contributions</title></rect>
+<rect x="667" y="128" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-10-29: 41 contributions</title></rect>
 <rect x="667" y="145" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-10-30: 30 contributions</title></rect>
 <rect x="667" y="162" width="13" height="13" rx="3" fill="#8da780"><title>2026-10-31: 21 contributions</title></rect>
-<rect x="684" y="60" width="13" height="13" rx="3" fill="#344b38"><title>2026-11-01: 37 contributions</title></rect>
+<rect x="684" y="60" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-11-01: 37 contributions</title></rect>
 <rect x="684" y="77" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-02: 21 contributions</title></rect>
 <rect x="684" y="94" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-03: 1 contributions</title></rect>
 <rect x="684" y="111" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-04: 3 contributions</title></rect>
-<rect x="684" y="128" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-05: 13 contributions</title></rect>
+<rect x="684" y="128" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-05: 13 contributions</title></rect>
 <rect x="684" y="145" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-06: 24 contributions</title></rect>
 <rect x="684" y="162" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-11-07: 35 contributions</title></rect>
 <rect x="701" y="60" width="13" height="13" rx="3" fill="#344b38"><title>2026-11-08: 108 contributions</title></rect>
 <rect x="701" y="77" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-09: 24 contributions</title></rect>
 <rect x="701" y="94" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-10: 9 contributions</title></rect>
 <rect x="701" y="111" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-11: 1 contributions</title></rect>
-<rect x="701" y="128" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-12: 13 contributions</title></rect>
+<rect x="701" y="128" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-12: 13 contributions</title></rect>
 <rect x="701" y="145" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-13: 1 contributions</title></rect>
 <rect x="701" y="162" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-14: 5 contributions</title></rect>
 <rect x="718" y="60" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-15: 6 contributions</title></rect>
@@ -106,6 +105,7 @@
 <rect x="752" y="60" width="13" height="13" rx="3" fill="#bac9a9"><title>2026-11-29: 2 contributions</title></rect>
 <rect x="752" y="77" width="13" height="13" rx="3" fill="#8da780"><title>2026-11-30: 23 contributions</title></rect>
 <rect x="752" y="94" width="13" height="13" rx="3" fill="#5e7b59"><title>2026-12-01: 31 contributions</title></rect>
-<text x="24" y="210" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Sep 09 – Dec 01, 2026</text>
+<rect x="752" y="111" width="13" height="13" rx="3" fill="#344b38"><title>2026-12-02: 57 contributions</title></rect>
+<text x="24" y="210" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Sep 10 – Dec 02, 2026</text>
 <text x="708" y="210" font-size="10" fill="#68776e" font-weight="400" font-family="Segoe UI,Arial,sans-serif">Daily update</text>
 </svg>
